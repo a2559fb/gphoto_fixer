@@ -1,0 +1,9 @@
+# Required: image metadata for JPEG, PNG, WebP and TIFF.
+Pillow>=9.0
+
+# Optional external tools (not installable through pip):
+#   exiftool  - metadata for HEIC/HEIF/AVIF, GIF, JPEG 2000, JXL, PSD, MPO
+#               and camera raw files. Without it those formats are skipped.
+#   ffmpeg    - metadata for video containers. Without it videos are skipped.
+# Install them with your package manager, e.g. `pkg install exiftool ffmpeg`
+# on Termux or `apt install libimage-exiftool-perl ffmpeg` on Debian/Ubuntu.
