@@ -1,7 +1,5 @@
 # Google Photos Takeout Fixer
 
-**此项目由DeepSeek V4.1 Flash完成，未经过人工审查与测试**
-
 A small Python tool for cleaning up a Google Photos Takeout export:
 
 1. Reads Takeout JSON sidecars and writes capture time, GPS and descriptions
